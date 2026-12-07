@@ -7,7 +7,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "SOCONAV",
         "dATE_SITUATIONField": "/Date(1785020400000+0100)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(46800000+0000)/",
         "nOM_NAVIREField": "GRONA HAWK",
         "nUMERO_ESCALEField": 201471273,
@@ -19,10 +19,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 50.1198663125,
-      "berth_hours": 3198.007334065274,
+      "berth_hours": 3203.8456609002737,
       "first_seen": "2026-07-21T03:17:43.111373+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9975193-201474292": {
       "entry": {
@@ -31,7 +31,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "UNIVERSAL SHIPPING  SA",
         "dATE_SITUATIONField": "/Date(1796256000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(36000000+0000)/",
         "nOM_NAVIREField": "CATHERINE",
         "nUMERO_ESCALEField": 201474292,
@@ -43,10 +43,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 153.95401138611112,
-      "berth_hours": 62.36562758361111,
+      "berth_hours": 68.2039544186111,
       "first_seen": "2026-11-19T01:22:41.369765+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9708069-201474310": {
       "entry": {
@@ -55,7 +55,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "SFAA SHIPPING",
         "dATE_SITUATIONField": "/Date(1795910400000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(47100000+0000)/",
         "nOM_NAVIREField": "SOLIDARNOSC",
         "nUMERO_ESCALEField": 201474310,
@@ -67,10 +67,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 112.51478530333333,
-      "berth_hours": 148.14224627555552,
+      "berth_hours": 153.98057311055553,
       "first_seen": "2026-11-19T18:32:03.912824+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "1079668-201473878": {
       "entry": {
@@ -79,7 +79,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "SOCONAV",
         "dATE_SITUATIONField": "/Date(1794268800000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(24900000+0000)/",
         "nOM_NAVIREField": "FU ZHOU WAN",
         "nUMERO_ESCALEField": 201473878,
@@ -91,10 +91,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 0.0,
-      "berth_hours": 333.76049383916666,
+      "berth_hours": 339.59882067416663,
       "first_seen": "2026-11-22T22:24:26.189362+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9903073-201474386": {
       "entry": {
@@ -127,7 +127,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "UNIVERSAL SHIPPING  SA",
         "dATE_SITUATIONField": "/Date(1795651200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(75420000+0000)/",
         "nOM_NAVIREField": "ADASTAR",
         "nUMERO_ESCALEField": 201474388,
@@ -138,11 +138,11 @@
         "tYP_NAVIREField": "VRAQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 234.28916609361107,
+      "anchorage_hours": 240.12749292861108,
       "berth_hours": 0.0,
       "first_seen": "2026-11-23T12:17:03.500172+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9955014-201474445": {
       "entry": {
@@ -151,7 +151,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(55800000+0000)/",
         "nOM_NAVIREField": "XIN ZHI SEA",
         "nUMERO_ESCALEField": 201474445,
@@ -163,10 +163,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 111.29331196861109,
-      "berth_hours": 130.60665300444444,
+      "berth_hours": 136.44497983944444,
       "first_seen": "2026-11-24T20:47:32.003359+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9482562-201474443": {
       "entry": {
@@ -175,7 +175,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "MH BLAND (EX.AGENCE MED)",
         "dATE_SITUATIONField": "/Date(1795651200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(20100000+0000)/",
         "nOM_NAVIREField": "VELOS POLARIS",
         "nUMERO_ESCALEField": 201474443,
@@ -186,11 +186,11 @@
         "tYP_NAVIREField": "GAZIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 252.45545907472223,
+      "anchorage_hours": 258.2937859097222,
       "berth_hours": 0.0,
       "first_seen": "2026-11-24T20:47:32.003359+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9194830-201474467": {
       "entry": {
@@ -199,7 +199,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "UNIVERSAL SHIPPING",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(55800000+0000)/",
         "nOM_NAVIREField": "RIX ELEONORA",
         "nUMERO_ESCALEField": 201474467,
@@ -211,10 +211,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 53.60982229555555,
-      "berth_hours": 0.0,
+      "berth_hours": 5.838326835,
       "first_seen": "2026-11-25T14:49:50.043548+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9423853-201474479": {
       "entry": {
@@ -223,7 +223,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "GLOBAL SEA SERVICES",
         "dATE_SITUATIONField": "/Date(1796083200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(28500000+0000)/",
         "nOM_NAVIREField": "MORAIME",
         "nUMERO_ESCALEField": 201474479,
@@ -235,10 +235,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 0.0,
-      "berth_hours": 111.29331196861109,
+      "berth_hours": 117.1316388036111,
       "first_seen": "2026-11-25T14:49:50.043548+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9793844-201474452": {
       "entry": {
@@ -247,7 +247,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "UNIVERSAL SHIPPING",
         "dATE_SITUATIONField": "/Date(1796256000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(78300000+0000)/",
         "nOM_NAVIREField": "BANGLAR ARJAN",
         "nUMERO_ESCALEField": 201474452,
@@ -259,10 +259,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 163.1212753736111,
-      "berth_hours": 62.36562758361111,
+      "berth_hours": 68.2039544186111,
       "first_seen": "2026-11-25T14:49:50.043548+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9237204-201474511": {
       "entry": {
@@ -271,7 +271,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "AGEMAFRIC",
         "dATE_SITUATIONField": "/Date(1796169600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(47100000+0000)/",
         "nOM_NAVIREField": "BOZBURUN-M",
         "nUMERO_ESCALEField": 201474511,
@@ -282,11 +282,11 @@
         "tYP_NAVIREField": "CHIMIQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 87.42953809666666,
+      "anchorage_hours": 93.26786493166667,
       "berth_hours": 0.0,
       "first_seen": "2026-11-26T18:16:04.093280+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9354052-201474495": {
       "entry": {
@@ -295,7 +295,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "C O M A N A V",
         "dATE_SITUATIONField": "/Date(1796169600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(72000000+0000)/",
         "nOM_NAVIREField": "LADY DIVINA",
         "nUMERO_ESCALEField": 201474495,
@@ -307,10 +307,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 0.0,
-      "berth_hours": 87.42953809666666,
+      "berth_hours": 93.26786493166667,
       "first_seen": "2026-11-26T18:16:04.093280+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9578787-201474513": {
       "entry": {
@@ -319,7 +319,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "GLOBAL CARGO LEADER",
         "dATE_SITUATIONField": "/Date(1796342400000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(48360000+0000)/",
         "nOM_NAVIREField": "XIN HAI TONG 39",
         "nUMERO_ESCALEField": 201474513,
@@ -331,10 +331,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 33.81971580111111,
-      "berth_hours": 53.60982229555555,
+      "berth_hours": 59.44814913055555,
       "first_seen": "2026-11-26T18:16:04.093280+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9777541-201474510": {
       "entry": {
@@ -343,7 +343,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "SOCONAV",
         "dATE_SITUATIONField": "/Date(1796083200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(36480000+0000)/",
         "nOM_NAVIREField": "MAYOURY",
         "nUMERO_ESCALEField": 201474510,
@@ -355,34 +355,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 0.0,
-      "berth_hours": 111.29331196861109,
+      "berth_hours": 117.1316388036111,
       "first_seen": "2026-11-26T18:16:04.093280+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
-    },
-    "9757979-201474534": {
-      "entry": {
-        "cODE_CONSIGNATAIREField": "000483",
-        "cODE_PORTField": "",
-        "cODE_SOCIETEField": "07",
-        "cONSIGNATAIREField": "COMATAM",
-        "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796505352480+0000)/",
-        "hEURE_SITUATIONField": "/Date(66818000+0000)/",
-        "nOM_NAVIREField": "CHEMROAD SIRIUS",
-        "nUMERO_ESCALEField": 201474534,
-        "nUMERO_LLOYDField": "9757979",
-        "oPERATEURField": "OCP",
-        "pROVField": "AMSTERDAM",
-        "sITUATIONField": "PREVU",
-        "tYP_NAVIREField": "CHIMIQUIER"
-      },
-      "current_status": "PREVU",
-      "anchorage_hours": 0.0,
-      "berth_hours": 0.0,
-      "first_seen": "2026-11-27T19:50:53.266892+00:00",
-      "last_updated": "2026-12-05T21:26:15.006810+00:00",
-      "last_seen": "2026-12-05T21:26:15.006810+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9354090-201474531": {
       "entry": {
@@ -415,7 +391,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "SEATRADE",
         "dATE_SITUATIONField": "/Date(1796342400000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(78720000+0000)/",
         "nOM_NAVIREField": "MIAMI LIGHT",
         "nUMERO_ESCALEField": 201474540,
@@ -426,11 +402,11 @@
         "tYP_NAVIREField": "TANKER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 151.6749760108333,
+      "anchorage_hours": 157.5133028458333,
       "berth_hours": 13.2032773475,
       "first_seen": "2026-11-28T11:30:11.844054+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9397248-201474545": {
       "entry": {
@@ -439,7 +415,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "AGEMAFRIC",
         "dATE_SITUATIONField": "/Date(1796169600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(49980000+0000)/",
         "nOM_NAVIREField": "ORIENT PRESTIGE",
         "nUMERO_ESCALEField": 201474545,
@@ -450,11 +426,11 @@
         "tYP_NAVIREField": "VRAQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 87.42953809666666,
+      "anchorage_hours": 93.26786493166667,
       "berth_hours": 0.0,
       "first_seen": "2026-11-28T19:05:11.608207+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9549669-201474558": {
       "entry": {
@@ -463,7 +439,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "TRADE NAV",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(50400000+0000)/",
         "nOM_NAVIREField": "SANDRA",
         "nUMERO_ESCALEField": 201474558,
@@ -475,10 +451,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 87.42953809666666,
-      "berth_hours": 0.0,
+      "berth_hours": 5.838326835,
       "first_seen": "2026-11-29T17:07:17.547742+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9498884-201474554": {
       "entry": {
@@ -487,7 +463,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "C O M A N A V",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(46800000+0000)/",
         "nOM_NAVIREField": "ULUSOY-9",
         "nUMERO_ESCALEField": 201474554,
@@ -499,10 +475,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 87.42953809666666,
-      "berth_hours": 0.0,
+      "berth_hours": 5.838326835,
       "first_seen": "2026-11-29T17:07:17.547742+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9535876-201474553": {
       "entry": {
@@ -511,7 +487,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796256000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(17400000+0000)/",
         "nOM_NAVIREField": "CHANG CHANG DONG HAI",
         "nUMERO_ESCALEField": 201474553,
@@ -523,10 +499,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 97.3519510386111,
-      "berth_hours": 62.36562758361111,
+      "berth_hours": 68.2039544186111,
       "first_seen": "2026-11-29T17:07:17.547742+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9262534-201474560": {
       "entry": {
@@ -535,7 +511,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "GLOBAL CARGO LEADER",
         "dATE_SITUATIONField": "/Date(1795910400000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(80700000+0000)/",
         "nOM_NAVIREField": "ADAM PRIME",
         "nUMERO_ESCALEField": 201474560,
@@ -546,11 +522,11 @@
         "tYP_NAVIREField": "VRAQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 159.71757862222216,
+      "anchorage_hours": 165.55590545722217,
       "berth_hours": 0.0,
       "first_seen": "2026-11-30T04:27:00.684143+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9574042-201474586": {
       "entry": {
@@ -559,7 +535,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "SOMATIME",
         "dATE_SITUATIONField": "/Date(1796688000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(53006000+0000)/",
         "nOM_NAVIREField": "AGIA IRINI",
         "nUMERO_ESCALEField": 201474586,
@@ -573,8 +549,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-11-30T16:01:31.880591+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9647318-201474571": {
       "entry": {
@@ -583,7 +559,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "C O M A N A V",
         "dATE_SITUATIONField": "/Date(1796169600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(34740000+0000)/",
         "nOM_NAVIREField": "ENDURANCE",
         "nUMERO_ESCALEField": 201474571,
@@ -594,11 +570,11 @@
         "tYP_NAVIREField": "VRAQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 87.42953809666666,
+      "anchorage_hours": 93.26786493166667,
       "berth_hours": 0.0,
       "first_seen": "2026-11-30T16:01:31.880591+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9958755-201474527": {
       "entry": {
@@ -607,7 +583,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "GLOBE MARINE",
         "dATE_SITUATIONField": "/Date(1796256000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(42900000+0000)/",
         "nOM_NAVIREField": "AAL LIMASSOL",
         "nUMERO_ESCALEField": 201474527,
@@ -619,10 +595,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 25.063910513055554,
-      "berth_hours": 62.36562758361111,
+      "berth_hours": 68.2039544186111,
       "first_seen": "2026-11-30T16:01:31.880591+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9339454-201474491": {
       "entry": {
@@ -631,7 +607,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1795996800000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(67860000+0000)/",
         "nOM_NAVIREField": "AKIJ HERITAGE",
         "nUMERO_ESCALEField": 201474491,
@@ -642,11 +618,11 @@
         "tYP_NAVIREField": "VRAQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 132.9849454583333,
+      "anchorage_hours": 138.8232722933333,
       "berth_hours": 0.0,
       "first_seen": "2026-12-01T07:10:58.163533+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9937579-201474594": {
       "entry": {
@@ -655,7 +631,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "ATLANTIC TRADING AND SHIPPING",
         "dATE_SITUATIONField": "/Date(1797206400000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(36018000+0000)/",
         "nOM_NAVIREField": "GREAT TRADER",
         "nUMERO_ESCALEField": 201474594,
@@ -669,8 +645,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-02T04:52:28.044096+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9451575-201474600": {
       "entry": {
@@ -679,7 +655,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "AGEMAFRIC",
         "dATE_SITUATIONField": "/Date(1796601600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(75633000+0000)/",
         "nOM_NAVIREField": "SENATA",
         "nUMERO_ESCALEField": 201474600,
@@ -693,8 +669,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-02T04:52:28.044096+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9792448-201474550": {
       "entry": {
@@ -703,7 +679,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "TRADE NAV",
         "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(79440000+0000)/",
         "nOM_NAVIREField": "SAKURA L",
         "nUMERO_ESCALEField": 201474550,
@@ -714,11 +690,11 @@
         "tYP_NAVIREField": "VRAQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 17.519465455833334,
+      "anchorage_hours": 23.357792290833334,
       "berth_hours": 0.0,
       "first_seen": "2026-12-02T04:52:28.044096+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9423853-201474615": {
       "entry": {
@@ -727,7 +703,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(36000000+0000)/",
         "nOM_NAVIREField": "MORAIME",
         "nUMERO_ESCALEField": 201474615,
@@ -738,11 +714,11 @@
         "tYP_NAVIREField": "VRAQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 8.547397238611111,
+      "anchorage_hours": 14.385724073611112,
       "berth_hours": 0.0,
       "first_seen": "2026-12-02T04:52:28.044096+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "1028205-201474593": {
       "entry": {
@@ -751,7 +727,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "NOBLE SHIPPING",
         "dATE_SITUATIONField": "/Date(1796256000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(57000000+0000)/",
         "nOM_NAVIREField": "NORD DELTA",
         "nUMERO_ESCALEField": 201474593,
@@ -762,11 +738,11 @@
         "tYP_NAVIREField": "VRAQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 62.36562758361111,
+      "anchorage_hours": 68.2039544186111,
       "berth_hours": 0.0,
       "first_seen": "2026-12-02T04:52:28.044096+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9934670-201474478": {
       "entry": {
@@ -775,7 +751,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "SEATRADE",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(52560000+0000)/",
         "nOM_NAVIREField": "ASTOR",
         "nUMERO_ESCALEField": 201474478,
@@ -787,10 +763,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 111.29331196861109,
-      "berth_hours": 0.0,
+      "berth_hours": 5.838326835,
       "first_seen": "2026-12-02T04:52:28.044096+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9565730-201474641": {
       "entry": {
@@ -799,7 +775,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1797465600000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(70239000+0000)/",
         "nOM_NAVIREField": "CHEMROAD SEA",
         "nUMERO_ESCALEField": 201474641,
@@ -813,8 +789,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-03T04:44:17.630035+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9780548-201474640": {
       "entry": {
@@ -823,7 +799,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1797120000000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(49967000+0000)/",
         "nOM_NAVIREField": "ACADIA PARK",
         "nUMERO_ESCALEField": 201474640,
@@ -837,8 +813,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-03T04:44:17.630035+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9731042-201474543": {
       "entry": {
@@ -847,7 +823,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796947200000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(35657000+0000)/",
         "nOM_NAVIREField": "CLIPPER VENUS",
         "nUMERO_ESCALEField": 201474543,
@@ -861,8 +837,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-03T04:44:17.630035+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9956501-201474618": {
       "entry": {
@@ -871,7 +847,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "GLOBE MARINE",
         "dATE_SITUATIONField": "/Date(1796688000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(48000+0000)/",
         "nOM_NAVIREField": "MUNDAKA NM",
         "nUMERO_ESCALEField": 201474618,
@@ -885,8 +861,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-03T04:44:17.630035+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9223784-201474645": {
       "entry": {
@@ -943,7 +919,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796256000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(72720000+0000)/",
         "nOM_NAVIREField": "CAIPIRINHA",
         "nUMERO_ESCALEField": 201474616,
@@ -955,10 +931,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 25.063910513055554,
-      "berth_hours": 62.36562758361111,
+      "berth_hours": 68.2039544186111,
       "first_seen": "2026-12-03T04:44:17.630035+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9733272-201474609": {
       "entry": {
@@ -967,7 +943,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "AGEMAFRIC",
         "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(4380000+0000)/",
         "nOM_NAVIREField": "AFRICAN STORK",
         "nUMERO_ESCALEField": 201474609,
@@ -979,10 +955,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 56.37963267861112,
-      "berth_hours": 31.049905418055555,
+      "berth_hours": 36.888232253055556,
       "first_seen": "2026-12-03T04:44:17.630035+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9786798-201474666": {
       "entry": {
@@ -991,7 +967,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(5760000+0000)/",
         "nOM_NAVIREField": "ALBUFERA TMA",
         "nUMERO_ESCALEField": 201474666,
@@ -1003,10 +979,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 45.06242505694444,
-      "berth_hours": 8.547397238611111,
+      "berth_hours": 14.385724073611112,
       "first_seen": "2026-12-04T05:48:07.707882+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9989560-201474653": {
       "entry": {
@@ -1015,7 +991,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(54900000+0000)/",
         "nOM_NAVIREField": "XT PROSPERITY",
         "nUMERO_ESCALEField": 201474653,
@@ -1027,10 +1003,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 62.36562758361111,
-      "berth_hours": 0.0,
+      "berth_hours": 5.838326835,
       "first_seen": "2026-12-04T05:48:07.707882+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9180334-201474664": {
       "entry": {
@@ -1039,7 +1015,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "HA TRANS",
         "dATE_SITUATIONField": "/Date(1796947200000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(52728000+0000)/",
         "nOM_NAVIREField": "FLORA",
         "nUMERO_ESCALEField": 201474664,
@@ -1053,8 +1029,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T05:48:07.707882+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9151383-201474655": {
       "entry": {
@@ -1063,7 +1039,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "SOMASAF",
         "dATE_SITUATIONField": "/Date(1796688000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(72017000+0000)/",
         "nOM_NAVIREField": "GOLDEN SHARK",
         "nUMERO_ESCALEField": 201474655,
@@ -1077,8 +1053,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T05:48:07.707882+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9223784-201474656": {
       "entry": {
@@ -1087,7 +1063,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "INTERCONA SARL",
         "dATE_SITUATIONField": "/Date(1796601600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(75631000+0000)/",
         "nOM_NAVIREField": "VISBORG",
         "nUMERO_ESCALEField": 201474656,
@@ -1101,8 +1077,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T05:48:07.707882+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9595981-201474670": {
       "entry": {
@@ -1111,7 +1087,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "GLOBE MARINE",
         "dATE_SITUATIONField": "/Date(1796601600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(43201000+0000)/",
         "nOM_NAVIREField": "GULLWING",
         "nUMERO_ESCALEField": 201474670,
@@ -1125,8 +1101,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T05:48:07.707882+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9703423-201474647": {
       "entry": {
@@ -1135,7 +1111,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "SOMASAF",
         "dATE_SITUATIONField": "/Date(1796601600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(468000+0000)/",
         "nOM_NAVIREField": "NAPHA NAREE",
         "nUMERO_ESCALEField": 201474647,
@@ -1149,8 +1125,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T05:48:07.707882+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9372585-201474669": {
       "entry": {
@@ -1159,7 +1135,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "NAVANTIA SARL",
         "dATE_SITUATIONField": "/Date(1796601600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(18004000+0000)/",
         "nOM_NAVIREField": "VERA A",
         "nUMERO_ESCALEField": 201474669,
@@ -1173,8 +1149,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T05:48:07.707882+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "1111820-201474668": {
       "entry": {
@@ -1183,7 +1159,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(24480000+0000)/",
         "nOM_NAVIREField": "RICHEBOURG",
         "nUMERO_ESCALEField": 201474668,
@@ -1194,11 +1170,11 @@
         "tYP_NAVIREField": "CONVENTIONEL"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 31.049905418055555,
+      "anchorage_hours": 36.888232253055556,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T05:48:07.707882+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9392183-201474651": {
       "entry": {
@@ -1207,7 +1183,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796342400000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(40800000+0000)/",
         "nOM_NAVIREField": "SIGRID THERESA",
         "nUMERO_ESCALEField": 201474651,
@@ -1218,11 +1194,11 @@
         "tYP_NAVIREField": "TANKER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 53.60982229555555,
+      "anchorage_hours": 59.44814913055555,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T05:48:07.707882+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9508794-201474694": {
       "entry": {
@@ -1231,7 +1207,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796947200000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(49144000+0000)/",
         "nOM_NAVIREField": "AMELAND",
         "nUMERO_ESCALEField": 201474694,
@@ -1245,8 +1221,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T14:33:28.606919+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9321093-201474688": {
       "entry": {
@@ -1255,7 +1231,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "GLOBE MARINE",
         "dATE_SITUATIONField": "/Date(1796688000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(43200000+0000)/",
         "nOM_NAVIREField": "LADY VIOLETTA",
         "nUMERO_ESCALEField": 201474688,
@@ -1269,8 +1245,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T14:33:28.606919+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9223784-201474687": {
       "entry": {
@@ -1279,7 +1255,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "INTERCONA SARL",
         "dATE_SITUATIONField": "/Date(1796688000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(75666000+0000)/",
         "nOM_NAVIREField": "VISBORG",
         "nUMERO_ESCALEField": 201474687,
@@ -1293,8 +1269,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T14:33:28.606919+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9113719-201474680": {
       "entry": {
@@ -1303,7 +1279,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "AGEMAFRIC",
         "dATE_SITUATIONField": "/Date(1796688000000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(28815000+0000)/",
         "nOM_NAVIREField": "ALONDRA",
         "nUMERO_ESCALEField": 201474680,
@@ -1317,8 +1293,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T14:33:28.606919+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9935569-201474685": {
       "entry": {
@@ -1327,7 +1303,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "PEREZ Y CIA MAROC",
         "dATE_SITUATIONField": "/Date(1796601600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(82851000+0000)/",
         "nOM_NAVIREField": "AKTI A",
         "nUMERO_ESCALEField": 201474685,
@@ -1341,8 +1317,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T14:33:28.606919+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9636644-201474690": {
       "entry": {
@@ -1350,9 +1326,9 @@
         "cODE_PORTField": "",
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "WORLDWIDE SERVICES AGENCY",
-        "dATE_SITUATIONField": "/Date(1796601600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
-        "hEURE_SITUATIONField": "/Date(45274000+0000)/",
+        "dATE_SITUATIONField": "/Date(1796688000000+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
+        "hEURE_SITUATIONField": "/Date(5674000+0000)/",
         "nOM_NAVIREField": "MAERSK AEGEAN",
         "nUMERO_ESCALEField": 201474690,
         "nUMERO_LLOYDField": "9636644",
@@ -1365,8 +1341,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T14:33:28.606919+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9347310-201474686": {
       "entry": {
@@ -1375,7 +1351,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "WORLDWIDE SERVICES AGENCY",
         "dATE_SITUATIONField": "/Date(1796860800000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(28800000+0000)/",
         "nOM_NAVIREField": "MOGIANA",
         "nUMERO_ESCALEField": 201474686,
@@ -1389,8 +1365,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T14:33:28.606919+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9701243-201474623": {
       "entry": {
@@ -1399,7 +1375,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796342400000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(41700000+0000)/",
         "nOM_NAVIREField": "ADALINE ",
         "nUMERO_ESCALEField": 201474623,
@@ -1411,10 +1387,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 0.0,
-      "berth_hours": 53.60982229555555,
+      "berth_hours": 59.44814913055555,
       "first_seen": "2026-12-04T14:33:28.606919+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9125267-201474699": {
       "entry": {
@@ -1423,7 +1399,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796601600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(43259000+0000)/",
         "nOM_NAVIREField": "FERICEK",
         "nUMERO_ESCALEField": 201474699,
@@ -1437,8 +1413,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T22:24:14.942296+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9195676-201474696": {
       "entry": {
@@ -1447,7 +1423,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "C O M A N A V",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(43020000+0000)/",
         "nOM_NAVIREField": "FRI TIDE",
         "nUMERO_ESCALEField": 201474696,
@@ -1458,11 +1434,11 @@
         "tYP_NAVIREField": "CONVENTIONEL"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 0.0,
+      "anchorage_hours": 5.838326835,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T22:24:14.942296+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9478999-201474697": {
       "entry": {
@@ -1471,7 +1447,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(63360000+0000)/",
         "nOM_NAVIREField": "LUCKY ALICE",
         "nUMERO_ESCALEField": 201474697,
@@ -1482,11 +1458,11 @@
         "tYP_NAVIREField": "VRAQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 22.73026677027778,
+      "anchorage_hours": 28.56859360527778,
       "berth_hours": 0.0,
       "first_seen": "2026-12-04T22:24:14.942296+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9349631-201474698": {
       "entry": {
@@ -1519,7 +1495,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "AGEMAFRIC",
         "dATE_SITUATIONField": "/Date(1796342400000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(65700000+0000)/",
         "nOM_NAVIREField": "KARSOY",
         "nUMERO_ESCALEField": 201474529,
@@ -1531,10 +1507,10 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 0.0,
-      "berth_hours": 45.76361802416667,
+      "berth_hours": 51.601944859166665,
       "first_seen": "2026-12-04T22:24:14.942296+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9618018-201474702": {
       "entry": {
@@ -1543,7 +1519,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "AGEMAFRIC",
         "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(41400000+0000)/",
         "nOM_NAVIREField": "AFRICAN SWIFT",
         "nUMERO_ESCALEField": 201474702,
@@ -1554,11 +1530,11 @@
         "tYP_NAVIREField": "VRAQUIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 31.049905418055555,
+      "anchorage_hours": 36.888232253055556,
       "berth_hours": 0.0,
       "first_seen": "2026-12-05T13:07:04.307678+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9223784-201474712": {
       "entry": {
@@ -1567,7 +1543,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "INTERCONA SARL",
         "dATE_SITUATIONField": "/Date(1796774400000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(75603000+0000)/",
         "nOM_NAVIREField": "VISBORG",
         "nUMERO_ESCALEField": 201474712,
@@ -1581,8 +1557,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-05T21:26:15.006810+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9773143-201474711": {
       "entry": {
@@ -1591,7 +1567,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(63600000+0000)/",
         "nOM_NAVIREField": "SOUTHERN OWL",
         "nUMERO_ESCALEField": 201474711,
@@ -1602,11 +1578,11 @@
         "tYP_NAVIREField": "PETROLIER"
       },
       "current_status": "EN RADE",
-      "anchorage_hours": 0.0,
+      "anchorage_hours": 5.838326835,
       "berth_hours": 0.0,
       "first_seen": "2026-12-05T21:26:15.006810+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9865532-201474710": {
       "entry": {
@@ -1632,126 +1608,6 @@
       "last_updated": "2026-12-06T20:10:03.967183+00:00",
       "last_seen": "2026-12-06T20:10:03.967183+00:00"
     },
-    "1019917-201474490": {
-      "entry": {
-        "cODE_CONSIGNATAIREField": "000669",
-        "cODE_PORTField": "",
-        "cODE_SOCIETEField": "06",
-        "cONSIGNATAIREField": "SEATRADE",
-        "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796505352480+0000)/",
-        "hEURE_SITUATIONField": "/Date(63540000+0000)/",
-        "nOM_NAVIREField": "BWEK BEACON",
-        "nUMERO_ESCALEField": 201474490,
-        "nUMERO_LLOYDField": "1019917",
-        "oPERATEURField": "MARSA MAROC",
-        "pROVField": "HUELVA",
-        "sITUATIONField": "APPAREILLAGE",
-        "tYP_NAVIREField": "GAZIER"
-      },
-      "current_status": "APPAREILLAGE",
-      "anchorage_hours": 0.0,
-      "berth_hours": 0.0,
-      "first_seen": "2026-12-05T21:26:15.006810+00:00",
-      "last_updated": "2026-12-05T21:26:15.006810+00:00",
-      "last_seen": "2026-12-05T21:26:15.006810+00:00"
-    },
-    "9973420-201474024": {
-      "entry": {
-        "cODE_CONSIGNATAIREField": "000483",
-        "cODE_PORTField": "",
-        "cODE_SOCIETEField": "07",
-        "cONSIGNATAIREField": "COMATAM",
-        "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796505352480+0000)/",
-        "hEURE_SITUATIONField": "/Date(56280000+0000)/",
-        "nOM_NAVIREField": "LAYLA",
-        "nUMERO_ESCALEField": 201474024,
-        "nUMERO_LLOYDField": "9973420",
-        "oPERATEURField": "OCP",
-        "pROVField": "CASABLANCA",
-        "sITUATIONField": "APPAREILLAGE",
-        "tYP_NAVIREField": "CONVENTIONEL"
-      },
-      "current_status": "APPAREILLAGE",
-      "anchorage_hours": 0.0,
-      "berth_hours": 0.0,
-      "first_seen": "2026-12-05T21:26:15.006810+00:00",
-      "last_updated": "2026-12-05T21:26:15.006810+00:00",
-      "last_seen": "2026-12-05T21:26:15.006810+00:00"
-    },
-    "9728801-201474444": {
-      "entry": {
-        "cODE_CONSIGNATAIREField": "000411",
-        "cODE_PORTField": "",
-        "cODE_SOCIETEField": "07",
-        "cONSIGNATAIREField": "ATLANTIC TRADING AND SHIPPING",
-        "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796505352480+0000)/",
-        "hEURE_SITUATIONField": "/Date(47820000+0000)/",
-        "nOM_NAVIREField": "CL ZHENJIANG",
-        "nUMERO_ESCALEField": 201474444,
-        "nUMERO_LLOYDField": "9728801",
-        "oPERATEURField": "JLEC",
-        "pROVField": "NEWPORT NEWS",
-        "sITUATIONField": "APPAREILLAGE",
-        "tYP_NAVIREField": "VRAQUIER"
-      },
-      "current_status": "APPAREILLAGE",
-      "anchorage_hours": 0.0,
-      "berth_hours": 0.0,
-      "first_seen": "2026-12-05T21:26:15.006810+00:00",
-      "last_updated": "2026-12-05T21:26:15.006810+00:00",
-      "last_seen": "2026-12-05T21:26:15.006810+00:00"
-    },
-    "9392119-201474493": {
-      "entry": {
-        "cODE_CONSIGNATAIREField": "000093",
-        "cODE_PORTField": "",
-        "cODE_SOCIETEField": "07",
-        "cONSIGNATAIREField": "AGEMAFRIC",
-        "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796505352480+0000)/",
-        "hEURE_SITUATIONField": "/Date(19800000+0000)/",
-        "nOM_NAVIREField": "MELOI",
-        "nUMERO_ESCALEField": 201474493,
-        "nUMERO_LLOYDField": "9392119",
-        "oPERATEURField": "MARSA MAROC",
-        "pROVField": "NADOR",
-        "sITUATIONField": "APPAREILLAGE",
-        "tYP_NAVIREField": "VRAQUIER"
-      },
-      "current_status": "APPAREILLAGE",
-      "anchorage_hours": 0.0,
-      "berth_hours": 0.0,
-      "first_seen": "2026-12-05T21:26:15.006810+00:00",
-      "last_updated": "2026-12-05T21:26:15.006810+00:00",
-      "last_seen": "2026-12-05T21:26:15.006810+00:00"
-    },
-    "9038373-201474585": {
-      "entry": {
-        "cODE_CONSIGNATAIREField": "000483",
-        "cODE_PORTField": "",
-        "cODE_SOCIETEField": "07",
-        "cONSIGNATAIREField": "COMATAM",
-        "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796505352480+0000)/",
-        "hEURE_SITUATIONField": "/Date(8880000+0000)/",
-        "nOM_NAVIREField": "LADY NURAY",
-        "nUMERO_ESCALEField": 201474585,
-        "nUMERO_LLOYDField": "9038373",
-        "oPERATEURField": "OCP",
-        "pROVField": "CASABLANCA",
-        "sITUATIONField": "APPAREILLAGE",
-        "tYP_NAVIREField": "CONVENTIONEL"
-      },
-      "current_status": "APPAREILLAGE",
-      "anchorage_hours": 0.0,
-      "berth_hours": 0.0,
-      "first_seen": "2026-12-05T21:26:15.006810+00:00",
-      "last_updated": "2026-12-05T21:26:15.006810+00:00",
-      "last_seen": "2026-12-05T21:26:15.006810+00:00"
-    },
     "1082548-201474714": {
       "entry": {
         "cODE_CONSIGNATAIREField": "C1010",
@@ -1759,22 +1615,22 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "WORLDWIDE SERVICES AGENCY",
         "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
-        "hEURE_SITUATIONField": "/Date(86097000+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
+        "hEURE_SITUATIONField": "/Date(80280000+0000)/",
         "nOM_NAVIREField": "MAME DIARRA 1",
         "nUMERO_ESCALEField": 201474714,
         "nUMERO_LLOYDField": "1082548",
         "oPERATEURField": "ANP",
         "pROVField": "BANDIRMA",
-        "sITUATIONField": "PREVU",
+        "sITUATIONField": "EN RADE",
         "tYP_NAVIREField": "ROULIER"
       },
-      "current_status": "PREVU",
+      "current_status": "EN RADE",
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-06T02:38:53.891542+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9940992-201474169": {
       "entry": {
@@ -1782,23 +1638,23 @@
         "cODE_PORTField": "",
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "SEATRADE",
-        "dATE_SITUATIONField": "/Date(1795651200000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
-        "hEURE_SITUATIONField": "/Date(0+0000)/",
+        "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
+        "hEURE_SITUATIONField": "/Date(61200000+0000)/",
         "nOM_NAVIREField": "GAS JUSTESEN",
         "nUMERO_ESCALEField": 201474169,
         "nUMERO_LLOYDField": "9940992",
         "oPERATEURField": "MARSA MAROC",
         "pROVField": "NEDERLAND",
-        "sITUATIONField": "EN RADE",
+        "sITUATIONField": "A QUAI",
         "tYP_NAVIREField": "GAZIER"
       },
-      "current_status": "EN RADE",
-      "anchorage_hours": 0.0,
+      "current_status": "A QUAI",
+      "anchorage_hours": 5.838326835,
       "berth_hours": 0.0,
       "first_seen": "2026-12-06T11:37:13.337124+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9160346-201474720": {
       "entry": {
@@ -1807,7 +1663,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1797033600000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(49165000+0000)/",
         "nOM_NAVIREField": "VLISTBORG",
         "nUMERO_ESCALEField": 201474720,
@@ -1821,8 +1677,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-06T20:10:03.967183+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9223784-201474718": {
       "entry": {
@@ -1831,7 +1687,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "INTERCONA SARL",
         "dATE_SITUATIONField": "/Date(1796860800000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(75640000+0000)/",
         "nOM_NAVIREField": "VISBORG",
         "nUMERO_ESCALEField": 201474718,
@@ -1845,8 +1701,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-06T20:10:03.967183+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9527764-201474719": {
       "entry": {
@@ -1855,7 +1711,7 @@
         "cODE_SOCIETEField": "03",
         "cONSIGNATAIREField": "COMATAM",
         "dATE_SITUATIONField": "/Date(1796774400000+0000)/",
-        "date_SystemeField": "/Date(1796584559980+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(48922000+0000)/",
         "nOM_NAVIREField": "BLUE BIRD",
         "nUMERO_ESCALEField": 201474719,
@@ -1869,8 +1725,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-06T20:10:03.967183+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9382164-201474717": {
       "entry": {
@@ -1879,7 +1735,7 @@
         "cODE_SOCIETEField": "07",
         "cONSIGNATAIREField": "AGEMAFRIC",
         "dATE_SITUATIONField": "/Date(1796601600000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(64809000+0000)/",
         "nOM_NAVIREField": "KASSOS",
         "nUMERO_ESCALEField": 201474717,
@@ -1893,8 +1749,8 @@
       "anchorage_hours": 0.0,
       "berth_hours": 0.0,
       "first_seen": "2026-12-06T20:10:03.967183+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     },
     "9005742-201474671": {
       "entry": {
@@ -2167,7 +2023,7 @@
         "cODE_SOCIETEField": "06",
         "cONSIGNATAIREField": "SEATRADE",
         "dATE_SITUATIONField": "/Date(1796428800000+0000)/",
-        "date_SystemeField": "/Date(1796584559997+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
         "hEURE_SITUATIONField": "/Date(27300000+0000)/",
         "nOM_NAVIREField": "BIT FORCE",
         "nUMERO_ESCALEField": 201474559,
@@ -2179,10 +2035,34 @@
       },
       "current_status": "A QUAI",
       "anchorage_hours": 0.0,
-      "berth_hours": 0.0,
+      "berth_hours": 5.838326835,
       "first_seen": "2026-12-06T20:10:03.967183+00:00",
-      "last_updated": "2026-12-06T20:10:03.967183+00:00",
-      "last_seen": "2026-12-06T20:10:03.967183+00:00"
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
+    },
+    "9962500-201474642": {
+      "entry": {
+        "cODE_CONSIGNATAIREField": "000802",
+        "cODE_PORTField": "",
+        "cODE_SOCIETEField": "03",
+        "cONSIGNATAIREField": "COMATAM",
+        "dATE_SITUATIONField": "/Date(1796515200000+0000)/",
+        "date_SystemeField": "/Date(1796606291640+0000)/",
+        "hEURE_SITUATIONField": "/Date(84900000+0000)/",
+        "nOM_NAVIREField": "LISTRAUM",
+        "nUMERO_ESCALEField": 201474642,
+        "nUMERO_LLOYDField": "9962500",
+        "oPERATEURField": "OCP",
+        "pROVField": "GIBRALTAR",
+        "sITUATIONField": "EN RADE",
+        "tYP_NAVIREField": "CHIMIQUIER"
+      },
+      "current_status": "EN RADE",
+      "anchorage_hours": 0.0,
+      "berth_hours": 0.0,
+      "first_seen": "2026-12-07T02:00:21.943789+00:00",
+      "last_updated": "2026-12-07T02:00:21.943789+00:00",
+      "last_seen": "2026-12-07T02:00:21.943789+00:00"
     }
   },
   "history": [
